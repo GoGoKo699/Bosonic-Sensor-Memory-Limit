@@ -1,0 +1,51 @@
+{
+  "example": {
+    "D": 3,
+    "N": 3072,
+    "a": 6,
+    "b": 4847,
+    "c": 1,
+    "comparison_clipped_mse_over_variance": [
+      0.5,
+      1.0,
+      0.5
+    ],
+    "mean_photon_upper": 3071.25,
+    "memory_half_diamond_upper": 0.018578015,
+    "mse_upper": 0.000214321923
+  },
+  "sectors": {
+    "dimensions": [
+      2,
+      3,
+      7,
+      16
+    ],
+    "finest_interior_error": "<1e-11",
+    "max_aligned_error": "<1e-11",
+    "max_scaled_moment_error": [
+      0.199274,
+      0.049721,
+      0.012429
+    ],
+    "points_per_sector": [
+      64,
+      256,
+      1024
+    ]
+  },
+  "transfer": {
+    "max_absolute_error": [
+      7.63e-06,
+      7.22e-08,
+      1.12e-10,
+      "<2e-11"
+    ],
+    "points_per_axis": [
+      32,
+      64,
+      128,
+      256
+    ]
+  }
+}
