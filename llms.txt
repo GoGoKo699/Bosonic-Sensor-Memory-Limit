@@ -1,0 +1,17 @@
+# Bosonic sensor and memory
+
+One optical or mechanical mode stores arbitrary quantum information and senses a bounded position shift after vacuum attenuation. At inverse-energy loss, reliable dimension must be little-o of the square root of mean photon budget. Both outputs come from one endpoint instrument.
+
+## Choose a reading route
+
+- README.md gives the question, result table, example scaling and scope.
+- science/README.md connects the physical mechanism and proof dependencies.
+- science/model.md defines the channel, per-input mean energy, no bypass, worst-case half diamond and mean-square risk. Start with its theorem for precise quantifiers.
+- science/construction.md gives the code, residual readout, coherent sectors, tail estimates and energy accounting.
+- science/converse.md proves a memory lower bound independent of the input energy. Keep the encoder purification and the full interval of unknown shifts.
+- science/precision.md gives a global bound for biased estimators and the excess-risk theorem. Growing dimension is essential for the latter.
+- references/RELATED_WORK.md distinguishes packet and grid antecedents from the one-use bounds. references/references.bib gives citation data.
+- learning/BRIDGE.md translates quadrature conventions from Weedbrook et al. learning/MILESTONES.md develops 12 prerequisites and 18 steps of the argument.
+- verification/README.md explains python3 verification/run_all.py and verification/expected/results.json. Numerical examples test particular identities and bounds.
+
+The register dimension counts levels. The memory exponent and the extra sensing cost are known up to multiplicative constants. The leading sensing coefficient is sharp. Ideal continuous control and a finite mean without a hard number cutoff are part of the model.
