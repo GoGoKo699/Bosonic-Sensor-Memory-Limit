@@ -128,7 +128,7 @@ Builds on M06, M14, M18 · [Code](../science/construction.md) · [Test](../verif
 
 Fix one qubit and two shifts in a square of side one. Explain why the symmetric Zak phase treats both axes alike. Track the contraction of the grid sites and relate two bin parities to Bell recovery.
 
-Builds on M10, M19 · [Two-axis bridge](BRIDGE.md#two-unknown-shifts-and-one-qubit) · [Modular proof](https://github.com/GoGoKo699/Bosonic-Displacement-Area/blob/main/science/loss.md) · Brady et al. IV.4–5, VIII.3.2
+Builds on M10, M19 · [Two-axis bridge](BRIDGE.md#two-unknown-shifts-and-one-qubit) · [Modular proof](https://github.com/GoGoKo699/Bosonic-Displacement-Area/blob/20cfeb398df9a4bd8c5370e5198fbca2c9e929a5/science/loss.md) · Brady et al. IV.4–5, VIII.3.2
 
 ### M21 · Why average an unknown signal?
 

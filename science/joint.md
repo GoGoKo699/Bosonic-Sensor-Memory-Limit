@@ -1,6 +1,6 @@
 # How much information can one readout get about two shifts?
 
-[Scalar benchmark](precision.md) · [Modular construction](https://github.com/GoGoKo699/Bosonic-Displacement-Area/blob/main/science/loss.md) · [Comparisons](../references/RELATED_WORK.md) · [Checks](../verification/README.md)
+[Scalar benchmark](precision.md) · [Modular construction](https://github.com/GoGoKo699/Bosonic-Displacement-Area/blob/20cfeb398df9a4bd8c5370e5198fbca2c9e929a5/science/loss.md) · [Comparisons](../references/RELATED_WORK.md) · [Checks](../verification/README.md)
 
 At vacuum loss $`1/N`$, one qubit can stay in the sensor while it estimates **both** shifts with optimal summed mean-square error
 
@@ -33,7 +33,7 @@ Thus for $`0\lt c\lt1`$ the leading coefficient of $`N\mathcal R`$ is $`(1+c)^2/
 
 First consider $`c=1`$. Fix any encoded input. Replace the vacuum at the beam splitter by a coherent state displaced by $`z/\sqrt\lambda`$ and omit the output displacement. The received state is unchanged. The linear transformation sends that shift to $`z`$ at the received port and a displacement at the lost port, which disappears under the partial trace. This [beam-splitter identity](https://arxiv.org/pdf/1810.12335) is a calculation of the same probabilities. The physical receiver gets no extra port.
 
-Pull the estimation measurement back through everything fixed in this description. It becomes a POVM on the one coherent state $`|\alpha\rangle`$ with $`\alpha=(u+iv)/\sqrt{2\lambda}`$. Clip estimates to the square and round to a finite mesh for now. At each parameter, up to imaginary phase multiples of the state, the two derivatives are $`d`$ and $`i d`$, with
+Pull the estimation measurement back through everything fixed in this description. It becomes a POVM on the one coherent state $`|\alpha\rangle`$ with $`\alpha=(u+iv)/\sqrt{2\lambda}`$. Clip estimates to the square and round to a finite mesh for now. Let $`a`$ be the annihilation operator of that port. At each parameter, up to imaginary phase multiples of the state, the two derivatives are $`d`$ and $`i d`$, with
 
 ```math
 d=\frac{(a^\dagger-\bar\alpha)|\alpha\rangle}{\sqrt{2\lambda}},
@@ -71,7 +71,7 @@ The cross term vanishes since the probabilities sum to one. Cauchy–Schwarz the
 \mathcal R\ge\frac4{8\pi^2+\sup_z\mathrm{Tr}\,F(z)}.
 ```
 
-Here the worst risk dominates the average for the chosen input. Mesh rounding changes the clipped loss uniformly by a vanishing amount, so a uniform information bound for finite groupings suffices for every measurement. In particular at $`c=1`$ we get $`2/(N+4\pi^2)`$ without assuming local unbiasedness or neglecting boundary points.
+Here $`F(z)`$ denotes the Fisher matrix of the conditional outcome law. The worst risk dominates the average for the chosen input. Mesh rounding changes the clipped loss uniformly by a vanishing amount, so a uniform information bound for finite groupings suffices for every measurement. In particular at $`c=1`$ we get $`2/(N+4\pi^2)`$ without assuming local unbiasedness or neglecting boundary points.
 
 ## Where the energy constraint enters
 
@@ -112,7 +112,7 @@ Then $`A\ge0`$, the gain is one, $`(N+1)A^2+B^2=N+1`$ and $`A\sqrt N+\sqrt{N+1}=
 
 ## What a single oscillator attains
 
-The [direct construction](https://github.com/GoGoKo699/Bosonic-Displacement-Area/blob/main/science/loss.md) uses a square grid with period $`\sqrt\pi`$ on each syndrome axis. Its coherent logical factor carries the qubit. Unlike the [one-axis receiver](construction.md), it keeps both original periods and measures both offsets. A symmetric phase in the Zak wavefunction assigns equal energy to the two quadratures. Set
+The [direct construction](https://github.com/GoGoKo699/Bosonic-Displacement-Area/blob/20cfeb398df9a4bd8c5370e5198fbca2c9e929a5/science/loss.md) uses a square grid with period $`\sqrt\pi`$ on each syndrome axis. Its coherent logical factor carries the qubit. Unlike the [one-axis receiver](construction.md), it keeps both original periods and measures both offsets. A symmetric phase in the Zak wavefunction assigns equal energy to the two quadratures. Set
 
 ```math
 \begin{aligned}

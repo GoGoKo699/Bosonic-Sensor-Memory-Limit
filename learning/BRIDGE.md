@@ -36,7 +36,7 @@ The signed convolution in the proof is a comparison of correlations. Its kernel 
 
 ## Two unknown shifts and one qubit
 
-Use Anthony J. Brady, Alec Eickbusch, Shraddha Singh, Jing Wu and Quntao Zhuang, [*Advances in Bosonic Quantum Error Correction with Gottesman–Kitaev–Preskill Codes*](https://arxiv.org/html/2308.02913v4), arXiv 2308.02913v4, for the two-axis problem. In Example II.7 set the environmental occupation to zero. The resulting beam splitter has the same gain as above. The position quadrature here is called $`Q`$ in the [modular construction](https://github.com/GoGoKo699/Bosonic-Displacement-Area/blob/main/science/loss.md).
+Use Anthony J. Brady, Alec Eickbusch, Shraddha Singh, Jing Wu and Quntao Zhuang, [*Advances in Bosonic Quantum Error Correction with Gottesman–Kitaev–Preskill Codes*](https://arxiv.org/html/2308.02913v4), arXiv 2308.02913v4, for the two-axis problem. In Example II.7 set the environmental occupation to zero. The resulting beam splitter has the same gain as above. The position quadrature here is called $`Q`$ in the [modular construction](https://github.com/GoGoKo699/Bosonic-Displacement-Area/blob/20cfeb398df9a4bd8c5370e5198fbca2c9e929a5/science/loss.md).
 
 Sections IV.4–5 explain finite-energy grids and the Zak basis. Section VIII.3.2 uses a grid as a sensor. Here the two shifts range over a closed square of side one after loss. A grid of period $`\sqrt\pi`$ on each axis leaves room for both shifts and a qubit. The receiver keeps the original periods and measures both offsets. Alternating bins in the two quadratures test complementary logical observables in the proof.
 
