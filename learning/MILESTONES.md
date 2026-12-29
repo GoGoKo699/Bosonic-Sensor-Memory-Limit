@@ -2,9 +2,9 @@
 
 [Home](../README.md) · [Gaussian optics bridge](BRIDGE.md) · [Scientific account](../science/README.md)
 
-The first 12 milestones build a shared model for light, loss and reliable return. The next 18 follow the receiver, the obstruction for arbitrary codes and the cost of sharing the photon budget. The longer second phase connects three arguments that answer different parts of the question. The map highlights the essential reasoning. The linked proofs supply the technical details.
+The first 12 milestones build a shared model for light, loss and reliable return. The next 18 follow the receiver, the obstruction for arbitrary codes and the cost of sharing the photon budget. The longer second phase connects the one-axis storage threshold to the separate precision problem with two unknown shifts and a fixed qubit. The map highlights the essential reasoning. The linked proofs supply the technical details.
 
-Section numbers refer to [Weedbrook et al., *Gaussian Quantum Information*, v1](https://arxiv.org/abs/1110.3234v1).
+Unqualified section numbers refer to [Weedbrook et al., *Gaussian Quantum Information*, v1](https://arxiv.org/abs/1110.3234v1).
 
 ## Background and preliminaries
 
@@ -120,15 +120,15 @@ Builds on M10, M17 · [Code](../science/construction.md)
 
 ### M19 · When does recovery work?
 
-Compare the sector margin with the phase noise and control the Gaussian tail. Test the transition from an intact sector to a split one.
+Compare the sector margin with the phase noise and control the Gaussian tail. Trace out opposite factors to see why register recovery and the clipped estimate come from one instrument.
 
-Builds on M14, M18 · [Test](../verification/README.md)
+Builds on M06, M14, M18 · [Code](../science/construction.md) · [Test](../verification/README.md)
 
-### M20 · Why are the bounds simultaneous?
+### M20 · How can the receiver read a second offset?
 
-Trace out opposite output factors and account for clipping. The two marginal guarantees come from a single instrument.
+Fix one qubit and two shifts in a square of side one. Explain why the symmetric Zak phase treats both axes alike. Track the contraction of the grid sites and relate two bin parities to Bell recovery.
 
-Builds on M06, M19 · [Code](../science/construction.md)
+Builds on M10, M19 · [Two-axis bridge](BRIDGE.md#two-unknown-shifts-and-one-qubit) · [Modular proof](https://github.com/GoGoKo699/Bosonic-Displacement-Area/blob/20cfeb398df9a4bd8c5370e5198fbca2c9e929a5/science/loss.md) · Brady et al. IV.4–5, VIII.3.2
 
 ### M21 · Why average an unknown signal?
 
@@ -172,20 +172,20 @@ Choose the lost-port translation that minimizes the generator variance. Integrat
 
 Builds on M06, M09 · [Precision](../science/precision.md)
 
-### M28 · How much position spread must storage use?
+### M28 · Where does the cost of storage enter?
 
-Approximate the purified momentum wavefunction by interval averages. Low position spread would contradict the decoupling test.
+Approximate the purified momentum wavefunction by interval averages. Too little position spread contradicts decoupling. Deduct the required spread from the momentum budget and explain why growing dimension makes the one-axis penalty visible.
 
-Builds on M22, M23, M27 · [Precision](../science/precision.md)
+Builds on M15, M19, M22, M23, M27 · [Precision](../science/precision.md)
 
-### M29 · Where is the sensing penalty visible?
+### M29 · Why are two scalar precision bounds insufficient?
 
-Subtract the sensing-only optimum after pricing the lost momentum budget. Explain why growing dimension separates the extra term from the remainder.
+Move both shifts to the vacuum input and bound the sum of the two Fisher informations for a coherent state. At loss $`1/N`$, compare this bound with the two modular variances. Explain how a small bias using the known interval improves the next term.
 
-Builds on M15, M20, M28 · [Precision](../science/precision.md)
+Builds on M05, M09, M20, M27 · [Joint precision](../science/joint.md) · [Brady et al. Example II.7](BRIDGE.md#two-unknown-shifts-and-one-qubit)
 
 ### M30 · How much can the force sensor remember?
 
-Combine necessity, construction and precision. Compare a slowly shrinking fraction of the square-root scale with a fixed fraction. Identify where zero loss changes the answer.
+For one shift, compare a shrinking fraction of the square-root storage scale with a fixed fraction and identify why zero loss changes the answer. For two shifts and one qubit, explain why the photon budget controls the optimum below $`c=1`$ and the vacuum input sets it above.
 
-Builds on M26, M29 · [Synthesis](../science/README.md)
+Builds on M26, M28, M29 · [Synthesis](../science/README.md) · [Two-axis limit](../science/joint.md)

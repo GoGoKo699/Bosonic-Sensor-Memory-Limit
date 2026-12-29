@@ -34,4 +34,12 @@ The [memory proof](../science/converse.md) asks what an inaccessible observer co
 
 The signed convolution in the proof is a comparison of correlations. Its kernel need not describe a physical detector. The [precision proof](../science/precision.md) uses only the momentum observation. If the input spread too little in position, its momentum wavefunction would vary slowly. A few vector averages could then capture too much of the reference state. That contradicts the independence required by reliable recovery.
 
-See the [milestones](MILESTONES.md) for the full sequence from quadrature units to the extra sensing cost.
+## Two unknown shifts and one qubit
+
+Use Anthony J. Brady, Alec Eickbusch, Shraddha Singh, Jing Wu and Quntao Zhuang, [*Advances in Bosonic Quantum Error Correction with Gottesman–Kitaev–Preskill Codes*](https://arxiv.org/html/2308.02913v4), arXiv 2308.02913v4, for the two-axis problem. In Example II.7 set the environmental occupation to zero. The resulting beam splitter has the same gain as above. The position quadrature here is called $`Q`$ in the [modular construction](https://github.com/GoGoKo699/Bosonic-Displacement-Area/blob/20cfeb398df9a4bd8c5370e5198fbca2c9e929a5/science/loss.md).
+
+Sections IV.4–5 explain finite-energy grids and the Zak basis. Section VIII.3.2 uses a grid as a sensor. Here the two shifts range over a closed square of side one after loss. A grid of period $`\sqrt\pi`$ on each axis leaves room for both shifts and a qubit. The receiver keeps the original periods and measures both offsets. Alternating bins in the two quadratures test complementary logical observables in the proof.
+
+A single apparatus must obtain both estimates. In the [joint precision argument](../science/joint.md), displacing the vacuum input by $`1/\sqrt\lambda`$ times the unknown shift reproduces the receiver’s signal. A single measurement on that coherent state has a bound on the sum of its two Fisher informations. At loss $`1/N`$ this forces a leading summed risk of $`2/N`$. The grid attains it. Drawing estimates slightly inward according to their distance from the endpoints improves the summed risk by $`8\pi^2/N^2`$ to second order without touching the qubit.
+
+See the [milestones](MILESTONES.md) for the path from quadrature units to both precision limits.

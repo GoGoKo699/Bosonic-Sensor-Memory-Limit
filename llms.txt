@@ -10,8 +10,9 @@ One optical or mechanical mode stores arbitrary quantum information and senses a
 - science/construction.md gives the code, residual readout, coherent sectors, tail estimates and energy accounting.
 - science/converse.md proves a memory lower bound independent of the input energy. Keep the encoder purification and the full interval of unknown shifts.
 - science/precision.md gives a global bound for biased estimators and the excess-risk theorem. Growing dimension is essential for the latter.
+- science/joint.md changes the promise to two shifts in a unit square and fixes one qubit. It gives a joint information bound, its transition at c = 1, and the second-order correction matching the linked modular construction.
 - references/RELATED_WORK.md distinguishes packet and grid antecedents from the one-use bounds. references/references.bib gives citation data.
-- learning/BRIDGE.md translates quadrature conventions from Weedbrook et al. learning/MILESTONES.md develops 12 prerequisites and 18 steps of the argument.
-- verification/README.md explains python3 verification/run_all.py and verification/expected/results.json. Numerical examples test particular identities and bounds.
+- learning/BRIDGE.md connects Weedbrook et al. on Gaussian optics to Brady et al. on grid readout. learning/MILESTONES.md develops 12 prerequisites and 18 steps of the argument.
+- verification/README.md explains python3 verification/run_all.py and verification/expected/results.json, plus the separate joint check in verification/check_joint.py. Numerical examples test particular identities and bounds.
 
 The register dimension counts levels. The memory exponent and the extra sensing cost are known up to multiplicative constants. The leading sensing coefficient is sharp. Ideal continuous control and a finite mean without a hard number cutoff are part of the model.

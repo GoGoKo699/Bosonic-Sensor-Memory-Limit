@@ -34,3 +34,9 @@ For an explicit cutoff, taper linearly from one to zero over $`5/16\le |x|\le7/1
 The script checks this inequality and evaluates both error formulas. It also integrates the clipped Gaussian comparison risk at $`u=-1,0,1`$, obtaining half, all and half of the unclipped variance.
 
 These are finite checks of identities and bounds. The uniform channel statements and asymptotic limits rely on the [proofs](../science/README.md).
+
+## Two-axis information and interval correction
+
+Run `python3 verification/check_joint.py` separately from the scalar suite. The [script](check_joint.py) minimizes the two-port derivative bound numerically over the fraction of the shift assigned to the input signal. It checks the [joint result](../science/joint.md) for two budgets, five loss constants and both endpoints of the optimization. The product of the optimized trace bound with $`w_*`$ should equal two within relative tolerance $`2\times10^{-9}`$.
+
+It also integrates the change in Gaussian risk directly over twelve standard deviations on each side, before projection, for $`w=10^{-6}`$ and shifts $`0,0.45,0.5`$. Dividing the change by $`w^2`$ gives about $`-34.92147561`$ in all three cases, within $`10^{-7}`$ of the interior formula for this choice of padding. These finite checks do not prove optimality, the Gaussian approximation or the uniform error estimates.

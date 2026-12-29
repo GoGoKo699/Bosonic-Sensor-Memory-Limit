@@ -22,6 +22,12 @@ A grid of narrow packets moves with the force. The receiver reads the offset **w
 
 The [construction](science/construction.md) allows ideal control, continuous measurements and an infinite grid of finite mean energy. The [model and theorem](science/model.md) specify which resources count. The exact constants in the memory exponent and the extra sensing cost remain open.
 
+## What changes with two unknown shifts?
+
+Fix one qubit and let position and momentum each shift by up to one half after loss. At loss fraction $`1/N`$ the sharp summed mean-square error is $`2/N-8\pi^2/N^2+o(N^{-2})`$. A [joint information bound](science/joint.md) accounts for the fact that one measurement must resolve both shifts.
+
+[Bosonic Displacement Area](https://github.com/GoGoKo699/Bosonic-Displacement-Area) supplies the [modular readout](https://github.com/GoGoKo699/Bosonic-Displacement-Area/blob/20cfeb398df9a4bd8c5370e5198fbca2c9e929a5/science/loss.md) that reaches the leading term with exponentially small logical error. Adjusting the reported estimates for the known endpoints reaches the next term. The growing-register result above concerns a single unknown shift.
+
 ## Reading and reproduction
 
 - [Scientific account](science/README.md) · [Prior work](references/RELATED_WORK.md) · [Bibliography](references/references.bib)
@@ -30,6 +36,7 @@ The [construction](science/construction.md) allows ideal control, continuous mea
 
 ```sh
 python3 verification/run_all.py
+python3 verification/check_joint.py
 ```
 
 ## Purpose and contact
